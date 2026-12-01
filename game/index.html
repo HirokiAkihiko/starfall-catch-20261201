@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Catch — one prompt, one game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="shell">
+  <header>
+    <h1>Starfall Catch</h1>
+    <p class="tagline">Built by an AI agent from one prompt. Catch stars, dodge bombs, 60 seconds.</p>
+  </header>
+
+  <section class="hud" aria-label="game status">
+    <div>Score <strong id="score">0</strong></div>
+    <div>Time <strong id="time">60</strong>s</div>
+    <div>Lives <strong id="lives">♥♥♥</strong></div>
+  </section>
+
+  <canvas id="field" width="480" height="720" aria-label="Starfall Catch game field"></canvas>
+
+  <p id="banner" class="banner" hidden></p>
+
+  <div class="controls">
+    <button id="startBtn" type="button">Start</button>
+    <p class="hint">Move with mouse, touch, or arrow keys. Stars +10, gold stars +25, bombs cost a life. Missed stars cost 2 points.</p>
+  </div>
+
+  <footer>
+    <p>One prompt: “Build me a tiny browser game: catch falling stars, dodge bombs, 60 seconds, score as you go.”</p>
+    <p><a href="https://make.fun/bounty/post-x-the-agent-builds-a-game-from-20261201-0800">The bounty on make.fun</a></p>
+  </footer>
+</main>
+<script src="game.js"></script>
+</body>
+</html>
